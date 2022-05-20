@@ -3,8 +3,6 @@ Welcome to the MultiblockMachine wiki!
 ## What is it about?
 Multiblock Machine (MM for short) is a Minecraft mod for modpack makers to create their own multiblock machines. These machines can receive and produce items, fluids and energy as configured.
 
-which could be useful whether you're playing or creating a modpack, 
-
 This page covers the basics of MM, however depending on what you're looking for, refer to the following for a more detailed guide:
 
 - **I'm a Player** — Quest book, Tutorial or other resource in/for the modpack you're playing.<br> 
