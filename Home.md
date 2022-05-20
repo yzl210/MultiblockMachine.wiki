@@ -22,9 +22,9 @@ Controller can be upgraded with Upgrade Chips, of which there are 5 tiers: Iron,
 Upgrades (do this and that).
 
 **Casings** are dummy blocks to build the frame of the machine.
-There are 3 tiers of casing: regular, Reinforced and Advanced.
+There are 3 tiers of casing: Regular, Reinforced and Advanced.
 
 **Input/Output blocks** are blocks that accept or return Items, Fluids and Energy. IO blocks can be upgraded to increase their flow capacity.
 
 ## I still have questions
-Please visit our [Discord Server](https://discord.com/invite/FFAdyuqNvm) or [open an issue](https://github.com/yzl210/MultiblockMachine/issues/new).
+Please visit our [Discord Server](https://discord.com/invite/FFAdyuqNvm) or [open an issue](https://github.com/yzl210/MultiblockMachine/issues/new) and we'll be happy to help.
